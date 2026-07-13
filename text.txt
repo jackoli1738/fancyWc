@@ -1,0 +1,11 @@
+Name: Bijaya 
+Class: IT 207
+
+For this assignment I had to build my own fancy command in
+Node.js. It could either combine two Linux commands into one or take a 
+single command and add a new feature to it. We also had to use AI to combine
+up with test cases and edge, then run the tests ourselves and fix
+any issue by hand.
+
+For my project I made fancyWc, which combines the cat and wc commands
+into one tool. 
