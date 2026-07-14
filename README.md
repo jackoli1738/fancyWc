@@ -3,7 +3,9 @@ Class: IT 207
 
 Section 1 — Command Description
 My chosen commands are cat and wc. The cat command is used to display the file contents, and the wc command is used to count things like lines, words, and characters.
+
 My fancy command idea is to create a tool called fancyWc that combines both commands into one, so instead of running cat and then wc separately, you get both in one output.
+
 My tool, when ran with a file name, first prints a short header with the line count, word count, and character count of the file. Right after that it prints the full contents of the file. So you get a quick summary and the file itself.
 
 To run it, use these commands in the terminal:
